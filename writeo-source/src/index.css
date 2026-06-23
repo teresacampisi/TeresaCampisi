@@ -1,0 +1,17 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #0a0e2e; font-family: 'Lucida Sans', 'Lucida Grande', 'Lucida Sans Unicode', sans-serif; -webkit-font-smoothing: antialiased; }
+textarea, button, input { font-family: inherit; }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0a0e2e; }
+::-webkit-scrollbar-thumb { background: #2a3580; border-radius: 3px; }
+
+@keyframes slideUp   { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+@keyframes fadeIn    { from { opacity:0; } to { opacity:1; } }
+@keyframes bounce    { 0%,100%{transform:scale(1)} 50%{transform:scale(1.18)} }
+@keyframes twinkle   { 0%,100%{opacity:0.3} 50%{opacity:0.9} }
+@keyframes glowPulse { 0%,100%{box-shadow:0 0 12px rgba(100,130,255,0.2)} 50%{box-shadow:0 0 28px rgba(100,130,255,0.45)} }
+
+.slide-up    { animation: slideUp 0.4s ease both; }
+.fade-in     { animation: fadeIn 0.5s ease both; }
+.bounce-anim { animation: bounce 0.7s ease; }
+.glow-pulse  { animation: glowPulse 3s ease-in-out infinite; }
